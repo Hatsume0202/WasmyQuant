@@ -1,0 +1,20 @@
+# Rust
+crates/backtest/target/
+crates/backtest/pkg/
+
+# Node
+www/node_modules/
+www/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WASM build artifacts in public
+www/public/wasm/
