@@ -1,0 +1,15 @@
+{
+  "name": "backtest",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "backtest_bg.wasm",
+    "backtest.js",
+    "backtest.d.ts"
+  ],
+  "main": "backtest.js",
+  "types": "backtest.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
